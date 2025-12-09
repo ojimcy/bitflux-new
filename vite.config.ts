@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     host: "::",
     port: 8080,
-    allowedHosts: ["decent-supposedly-ocelot.ngrok-free.app"],
+    allowedHosts: ["decent-supposedly-ocelot.ngrok-free.app", "bitflux.me", "www.bitflux.me"],
   },
   build: {
     outDir: "dist",

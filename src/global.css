@@ -1,0 +1,74 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-background: light-dark(hsl(0 0% 100%), hsl(0 0% 8%));
+  --color-foreground: light-dark(hsl(0 0% 12%), hsl(0 0% 95%));
+
+  --color-card: light-dark(hsl(0 0% 100%), hsl(0 0% 12%));
+  --color-card-foreground: light-dark(hsl(0 0% 12%), hsl(0 0% 95%));
+
+  --color-popover: light-dark(hsl(0 0% 100%), hsl(0 0% 12%));
+  --color-popover-foreground: light-dark(hsl(0 0% 12%), hsl(0 0% 95%));
+
+  --color-primary: hsl(158 100% 38%);
+  --color-primary-foreground: hsl(0 0% 100%);
+
+  --color-secondary: light-dark(hsl(0 0% 12%), hsl(0 0% 85%));
+  --color-secondary-foreground: light-dark(hsl(158 100% 38%), hsl(0 0% 12%));
+
+  --color-muted: light-dark(hsl(0 0% 90%), hsl(0 0% 30%));
+  --color-muted-foreground: light-dark(hsl(0 0% 50%), hsl(0 0% 70%));
+
+  --color-accent: light-dark(hsl(158 100% 38%), hsl(158 100% 44%));
+  --color-accent-foreground: hsl(0 0% 100%);
+
+  --color-destructive: hsl(0 84.2% 60.2%);
+  --color-destructive-foreground: light-dark(hsl(210 40% 98%), hsl(0 0% 100%));
+
+  --color-border: light-dark(hsl(0 0% 93%), hsl(0 0% 20%));
+  --color-input: light-dark(hsl(0 0% 97%), hsl(0 0% 18%));
+  --color-ring: hsl(158 100% 38%);
+
+  --color-sidebar-background: light-dark(hsl(0 0% 98%), hsl(0 0% 10%));
+  --color-sidebar-foreground: light-dark(hsl(0 0% 12%), hsl(0 0% 90%));
+  --color-sidebar-primary: hsl(158 100% 38%);
+  --color-sidebar-primary-foreground: hsl(0 0% 100%);
+  --color-sidebar-accent: hsl(158 100% 44%);
+  --color-sidebar-accent-foreground: hsl(0 0% 100%);
+  --color-sidebar-border: light-dark(hsl(0 0% 90%), hsl(0 0% 20%));
+  --color-sidebar-ring: hsl(158 100% 38%);
+
+  --color-success: hsl(158 100% 38%);
+  --color-success-foreground: hsl(0 0% 100%);
+
+  --color-warning: hsl(38 92% 50%);
+  --color-warning-foreground: hsl(0 0% 100%);
+
+  --radius-lg: 0.5rem;
+  --radius-md: calc(0.5rem - 2px);
+  --radius-sm: calc(0.5rem - 4px);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+}

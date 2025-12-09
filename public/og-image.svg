@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0f"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0a0a0f"/>
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="glowGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+
+  <!-- Glow effects -->
+  <ellipse cx="300" cy="200" rx="300" ry="200" fill="url(#glowGradient)"/>
+  <ellipse cx="900" cy="450" rx="250" ry="180" fill="url(#glowGradient)"/>
+
+  <!-- Grid pattern -->
+  <g stroke="#14b8a6" stroke-opacity="0.1" stroke-width="1">
+    <line x1="0" y1="157" x2="1200" y2="157"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="473" x2="1200" y2="473"/>
+    <line x1="300" y1="0" x2="300" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="900" y1="0" x2="900" y2="630"/>
+  </g>
+
+  <!-- Logo -->
+  <g transform="translate(100, 215)">
+    <circle cx="50" cy="50" r="48" fill="url(#accentGradient)"/>
+    <path d="M32 25h20c8 0 14 5 14 12 0 5-3 9-7 11 5 2 9 7 9 13 0 8-6 14-16 14H32V25z" fill="white"/>
+    <path d="M42 35v10h8c4 0 6-2 6-5s-2-5-6-5h-8z" fill="url(#accentGradient)"/>
+    <path d="M42 55v10h10c4 0 6-2 6-5s-2-5-6-5H42z" fill="url(#accentGradient)"/>
+    <path d="M68 30l8 8M68 38l8-8" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <path d="M68 62l8 8M68 70l8-8" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Text -->
+  <text x="220" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="bold" fill="white">BITFLUX</text>
+  <text x="220" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="32" fill="#9ca3af">Secure DeFi Yield Platform</text>
+
+  <!-- Stats cards -->
+  <g transform="translate(600, 180)">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="180" height="100" rx="16" fill="#1a1a2e" stroke="#14b8a6" stroke-opacity="0.3"/>
+    <text x="90" y="45" font-family="system-ui, sans-serif" font-size="36" font-weight="bold" fill="#14b8a6" text-anchor="middle">24%</text>
+    <text x="90" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#9ca3af" text-anchor="middle">Max Return</text>
+
+    <!-- Card 2 -->
+    <rect x="200" y="0" width="180" height="100" rx="16" fill="#1a1a2e" stroke="#14b8a6" stroke-opacity="0.3"/>
+    <text x="290" y="45" font-family="system-ui, sans-serif" font-size="36" font-weight="bold" fill="#14b8a6" text-anchor="middle">$1</text>
+    <text x="290" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#9ca3af" text-anchor="middle">Min Deposit</text>
+
+    <!-- Card 3 -->
+    <rect x="400" y="0" width="180" height="100" rx="16" fill="#1a1a2e" stroke="#14b8a6" stroke-opacity="0.3"/>
+    <text x="490" y="45" font-family="system-ui, sans-serif" font-size="36" font-weight="bold" fill="#14b8a6" text-anchor="middle">1-28d</text>
+    <text x="490" y="75" font-family="system-ui, sans-serif" font-size="14" fill="#9ca3af" text-anchor="middle">Lock Period</text>
+  </g>
+
+  <!-- Tagline -->
+  <text x="600" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="28" fill="white" text-anchor="middle">Earn Fixed Returns on Your Crypto</text>
+  <text x="600" y="445" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#9ca3af" text-anchor="middle">Verified Smart Contracts on BSC • Venus Protocol • PancakeSwap</text>
+
+  <!-- CTA Button -->
+  <g transform="translate(500, 480)">
+    <rect x="0" y="0" width="200" height="50" rx="25" fill="url(#accentGradient)"/>
+    <text x="100" y="33" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">Start Earning</text>
+  </g>
+
+  <!-- URL -->
+  <text x="600" y="590" font-family="system-ui, sans-serif" font-size="20" fill="#14b8a6" text-anchor="middle">bitflux.io</text>
+</svg>
